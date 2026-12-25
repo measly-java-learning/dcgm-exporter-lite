@@ -18,8 +18,8 @@ classifiers = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-  "nvidia-ml-py==13.615.71",
-  "prometheus-client==0.26.0",
+  "nvidia-ml-py==13.620.70",
+  "prometheus-client==0.27.0",
 ]
 
 [project.scripts]
